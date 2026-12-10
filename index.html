@@ -1740,12 +1740,12 @@ function kidTypeCount(kt){ return KIDS.filter(k => kidTypeOk(k, kt) && kidBandOk
 
 
 /* ── 비공개 방문 통계 (화면에는 아무것도 표시하지 않음) ──────────────
-   Firebase RTDB(site_stats/yeosu)에 누적 조회수·날짜별 조회수·탭 클릭 수만 남긴다.
+   Firebase RTDB(site_stats/gwangju)에 누적 조회수·날짜별 조회수·탭 클릭 수만 남긴다.
    실패해도 화면·콘솔에 아무 영향이 없도록 전부 try/catch + keepalive 로 보낸다.
    집계 제외: 자동 검증 브라우저(navigator.webdriver) · 로컬 파일(file:) ·
    ?notrack=1 로 한 번 설정하면 그 뒤로도 계속 빠지는 이 기기(localStorage 'site_notrack',
    해제는 ?track=1) · 예전 이름 ?me=1 / ?me=0 도 그대로 인정한다. */
-const STAT_URL = 'https://pickle-office-hwan-default-rtdb.asia-southeast1.firebasedatabase.app/site_stats/yeosu.json';
+const STAT_URL = 'https://pickle-office-hwan-default-rtdb.asia-southeast1.firebasedatabase.app/site_stats/gwangju.json';
 const STAT_ME_KEY = 'stat_ignore_me';   /* 예전 이름(?me=1) — 계속 인정 */
 const STAT_NT_KEY = 'site_notrack';     /* ?notrack=1 → 이 기기는 영구히 집계 제외 */
 function statQuery(){
@@ -3225,7 +3225,7 @@ const NSTOP = {
   key: 'gwangju_nearstop',
   groups: [], gi: 0, dirs: [], lat: null, lng: null,
   busy: false, timer: null, at: null, note: '', auto: false, autoTried: false,
-  pickKey: 'yeosu_stop_sel',   /* 마지막으로 고른 정류장 */
+  pickKey: 'gwangju_stop_sel',   /* 마지막으로 고른 정류장 */
   mode: 'idle',                     /* idle | near(내 위치) | stop(고른 정류장) */
   sel: null, denied: false, all: null
 };
@@ -3284,7 +3284,7 @@ function nsEach(list, limit, fn){
 /* 광주광역시 정류장 전체(약 1,700곳) — 12시간 캐시 */
 function nsStops(){
   try {
-    const raw = localStorage.getItem('yeosu_stops_v1');
+    const raw = localStorage.getItem('gwangju_stops_v1');
     if (raw){
       const o = JSON.parse(raw);
       if (o && o.v && o.v.length && Date.now() - o.t < 12 * 3600 * 1000) return Promise.resolve(o.v);
@@ -3297,13 +3297,13 @@ function nsStops(){
       id: String(s.nodeid || ''), nm: String(s.nodenm || '').trim(), no: String(s.nodeno || ''),
       lat: Number(s.gpslati), lng: Number(s.gpslong)
     })).filter(s => s.id && s.nm && isFinite(s.lat) && isFinite(s.lng));
-    try { localStorage.setItem('yeosu_stops_v1', JSON.stringify({ t:Date.now(), v:v })); } catch(e){}
+    try { localStorage.setItem('gwangju_stops_v1', JSON.stringify({ t:Date.now(), v:v })); } catch(e){}
     return v;
   });
 }
 /* 노선 정류장 순서 — 6시간 캐시 */
 function nsRouteStops(rid){
-  const key = 'yeosu_rs_' + rid;
+  const key = 'gwangju_rs_' + rid;
   try {
     const raw = localStorage.getItem(key);
     if (raw){

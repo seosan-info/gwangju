@@ -3,68 +3,337 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>광주광역시 생활정보 목록 | 광주광역시 생활정보</title>
-<meta name="description" content="광주 병의원·약국, 마트, 운동, 놀이터, 나들이, 축제, 할인, 버스 목록">
+<title>광주광역시 생활정보 총정리 — 병의원·약국 3,263곳·마트 1,549곳 | 광주광역시</title>
+<meta name="description" content="광주광역시 생활정보를 검색으로 바로 찾는 페이지. 병의원·약국 3,263곳, 마트·편의 1,549곳, 운동·체육 818곳, 놀이터·키즈 262곳, 아이 나들이 1,493곳, 축제·공연 79건, 할인 브랜드 63곳을 이름·주소·전화와 함께 정리했습니다.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://seosan-info.github.io/gwangju/guide/">
 <meta property="og:type" content="article">
-<meta property="og:title" content="광주광역시 생활정보 목록 | 광주광역시 생활정보">
-<meta property="og:description" content="광주 병의원·약국, 마트, 운동, 놀이터, 나들이, 축제, 할인, 버스 목록">
+<meta property="og:title" content="광주광역시 생활정보 총정리 — 병의원·약국 3,263곳·마트 1,549곳 | 광주광역시">
+<meta property="og:description" content="광주광역시 생활정보를 검색으로 바로 찾는 페이지. 병의원·약국 3,263곳, 마트·편의 1,549곳, 운동·체육 818곳, 놀이터·키즈 262곳, 아이 나들이 1,493곳, 축제·공연 79건, 할인 브랜드 63곳을 이름·주소·전화와 함께 정리했습니다.">
 <meta property="og:url" content="https://seosan-info.github.io/gwangju/guide/">
-<meta property="og:site_name" content="광주광역시 생활정보">
-<meta property="og:image" content="https://seosan-info.github.io/gwangju/og.jpg">
 <meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
 <style>
-:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;--line:#e3e7e1;
---green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;--gold:#a97512;--gold-s:#fbf2dd}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);line-height:1.65;font-size:15px;
-font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
 letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
-a{color:var(--green)}.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
 header.top{background:var(--paper);border-bottom:1px solid var(--line)}
-header.top .wrap{padding:12px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-header.top .back{font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
-header.top .site{font-size:13px;color:var(--muted);margin-left:auto}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
 main{padding:22px 0 40px}
-h1{font-size:23px;line-height:1.35;margin:0 0 8px;letter-spacing:-.02em}
-h2{font-size:17px;margin:28px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
-p.lead{margin:0 0 16px;color:var(--ink2)}
-.meta{font-size:12.5px;color:var(--muted);margin:0 0 18px}
-ul.idx{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-ul.idx a{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
-padding:13px 15px;text-decoration:none;color:inherit}
-ul.idx b{display:block;font-size:15px;font-weight:800}
-ul.idx span{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:11px 13px;margin:0 0 8px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
 .card b{display:block;font-size:15px;font-weight:800}
 .card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
 .card em{font-style:normal;color:var(--gold);font-weight:800}
-table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-th,td{padding:9px 11px;border-bottom:1px solid var(--line);font-size:13.5px;text-align:left;vertical-align:top}
-th{background:var(--green-s);font-size:12.5px;color:var(--green-d)}
 footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
 footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
 footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
 footer .fine{font-size:12px;line-height:1.6;margin:0}
-@media (max-width:420px){h1{font-size:20px}body{font-size:14.5px}}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
 </style>
-
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "광주광역시 생활정보", "item": "https://seosan-info.github.io/gwangju/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/gwangju/guide/"}]}, {"@context": "https://schema.org", "@type": "CollectionPage", "name": "광주광역시 생활정보 전체 목록 — 병의원·마트·나들이·축제 한눈에", "url": "https://seosan-info.github.io/gwangju/guide/", "isPartOf": {"@type": "WebSite", "name": "광주광역시 생활정보", "url": "https://seosan-info.github.io/gwangju/"}, "hasPart": [{"@type": "WebPage", "name": "🏥 병의원·약국", "url": "https://seosan-info.github.io/gwangju/guide/hospital/"}, {"@type": "WebPage", "name": "🛒 마트·편의", "url": "https://seosan-info.github.io/gwangju/guide/mart/"}, {"@type": "WebPage", "name": "💪 운동·체육", "url": "https://seosan-info.github.io/gwangju/guide/sports/"}, {"@type": "WebPage", "name": "🛝 놀이터·키즈", "url": "https://seosan-info.github.io/gwangju/guide/kids/"}, {"@type": "WebPage", "name": "🚗 아이 나들이", "url": "https://seosan-info.github.io/gwangju/guide/trip/"}, {"@type": "WebPage", "name": "🎉 축제·공연", "url": "https://seosan-info.github.io/gwangju/guide/event/"}, {"@type": "WebPage", "name": "🎁 내주변할인", "url": "https://seosan-info.github.io/gwangju/guide/deal/"}, {"@type": "WebPage", "name": "🚌 버스노선표", "url": "https://seosan-info.github.io/gwangju/guide/bus/"}]}]</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="back" href="../../">← 광주광역시 생활정보</a>
-  <span class="site">2026. 12. 10. 기준</span>
+<a class="back" href="../">← 광주광역시 생활정보 열기</a>
+<p class="site">광주광역시 생활정보 | 병의원·약국·마트·놀이터 5,892곳 · 축제·공연 79건</p>
 </div></header>
-<main class="wrap">
-<h1>광주광역시 생활정보 — 목록으로 찾기</h1><p class="lead">병의원·약국부터 마트, 운동, 놀이터, 아이 나들이, 축제·공연, 할인, 버스노선까지 광주 자료를 목록으로 정리했습니다. 화면에서 바로 찾으려면 전체 화면을 쓰세요.</p><p class="meta">2026년 12월 10일 기준 · 카카오맵·공공데이터 교차확인</p><ul class="idx"><li><a href="./hospital/"><b>병의원·약국</b><span>병의원 2,398곳과 약국 865곳, 모두 3,263곳의 이름·주소·전화·진료시간</span></a></li><li><a href="./mart/"><b>마트·편의·전통시장</b><span>대형마트·동네마트·편의점·전통시장 1,549곳</span></a></li><li><a href="./sports/"><b>운동·체육</b><span>공공체육·수영·헬스·요가·태권도·골프 818곳</span></a></li><li><a href="./kids/"><b>놀이터·키즈카페</b><span>근린공원·놀이터와 키즈카페 262곳</span></a></li><li><a href="./trip/"><b>아이 나들이</b><span>광주시청에서 차로 3시간 안 아이 나들이 1,493곳</span></a></li><li><a href="./event/"><b>축제·공연</b><span>광주·전남 2시간 안 축제·공연 81건</span></a></li><li><a href="./deal/"><b>내주변 할인·이벤트</b><span>12월 브랜드 이벤트 64개 · 광주 지점 612곳</span></a></li><li><a href="./bus/"><b>버스노선표</b><span>광주 시내버스 367개 노선과 유스퀘어 시외·고속 안내</span></a></li></ul>
-</main>
+<main><div class="wrap">
+<h1>광주광역시 생활정보 전체 목록 — 병의원·마트·나들이·축제 한눈에</h1>
+<p class="lead">광주광역시에서 쓸 병의원·약국, 마트·편의점, 운동 시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 주제별 목록으로 나눠 두었습니다. 자료 기준일 2026-12-11.</p>
+<p class="stamp">자료 기준 2026-12-11 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+
+<ul class="sum">
+<li>병의원·약국 <b>3,263곳</b> · 마트·편의 <b>1,549곳</b> · 운동·체육 <b>818곳</b> · 놀이터·키즈 <b>262곳</b></li>
+<li>아이 나들이 <b>1,493곳</b> (차로 3시간 안) · 축제·공연·전시 <b>79건</b> · 할인 브랜드 <b>63개</b></li>
+</ul>
+<p class="note">사이트에 수록된 장소·행사 <b>7,385곳</b>을 주제별로 나눠 정리했습니다. 목록을 누르면 이름·주소·전화·영업시간까지 한 번에 볼 수 있습니다.</p>
+<h2>주제별 목록</h2>
+<a class="card" href="hospital/"><b>🏥 병의원·약국</b><span><em>3,263곳</em> — 광주광역시 병의원·약국 목록과 진료시간</span></a>
+<a class="card" href="mart/"><b>🛒 마트·편의</b><span><em>1,549곳</em> — 광주광역시 마트·편의점·생활용품 매장</span></a>
+<a class="card" href="sports/"><b>💪 운동·체육</b><span><em>818곳</em> — 광주광역시 헬스·요가·골프·태권도·공공체육 시설</span></a>
+<a class="card" href="kids/"><b>🛝 놀이터·키즈</b><span><em>262곳</em> — 광주광역시 근린공원·놀이터·키즈카페</span></a>
+<a class="card" href="trip/"><b>🚗 아이 나들이</b><span><em>1,493곳</em> — 광주광역시에서 차로 3시간 안 아이 나들이</span></a>
+<a class="card" href="event/"><b>🎉 축제·공연</b><span><em>79건</em> — 광주광역시 근처 축제·공연·전시 일정</span></a>
+<a class="card" href="deal/"><b>🎁 내주변할인</b><span><em>63개 브랜드</em> — 광주광역시 매장에서 쓸 수 있는 할인·이벤트</span></a>
+<a class="card" href="bus/"><b>🚌 버스노선표</b><span><em>시간표</em> — 광주광역시 시내버스·시외버스 시간표</span></a>
+<a class="card" href="dong/"><b>🏘️ 동·읍·면별 생활정보</b><span><em>116개 동네</em> — 가까운 동네의 병의원·약국·마트·놀이터·나들이만 모아 보기</span></a>
+<h2>야간·휴일에도 진료하는 병원</h2>
+<p class="note">사이트에 야간진료·일·공휴일 진료로 표시된 병원·의원입니다. 진료 여부는 방문 전에 전화로 확인하세요.</p>
+<ul class="list">
+<li>
+<p class="nm">365바른마음치과의원</p>
+<p class="meta">치과 · 월계동</p>
+<p class="addr">광주광역시 광산구 첨단중앙로 110</p>
+<p class="tel">☎ <a href="tel:0627162080">062-716-2080</a></p>
+<p class="hours">🕒 월~금 09:30~21:00 · 토·일 09:30~17:00</p>
+<p class="desc">월계동에 있는 충치·잇몸 치료와 정기 검진을 보는 치과 의원입니다.</p>
+<p class="links"><a href="https://map.naver.com/p/search/365%EB%B0%94%EB%A5%B8%EB%A7%88%EC%9D%8C%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%EA%B4%91%EC%A3%BC" target="_blank" rel="nofollow noopener">네이버지도</a><a href="https://place.map.kakao.com/961952659" target="_blank" rel="nofollow noopener">카카오맵</a></p>
+</li>
+<li>
+<p class="nm">365소통한의원</p>
+<p class="meta">한의원·한방 · 쌍암동</p>
+<p class="addr">광주광역시 광산구 첨단강변로 93</p>
+<p class="tel">☎ <a href="tel:0629731075">062-973-1075</a></p>
+<p class="hours">🕒 월~금 09:30~20:00 · 토·일 09:30~15:00</p>
+<p class="desc">쌍암동에 있는 침·뜸·한약 처방을 보는 한의원입니다.</p>
+<p class="links"><a href="https://map.naver.com/p/search/365%EC%86%8C%ED%86%B5%ED%95%9C%EC%9D%98%EC%9B%90%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%EA%B4%91%EC%A3%BC" target="_blank" rel="nofollow noopener">네이버지도</a><a href="https://place.map.kakao.com/117908197" target="_blank" rel="nofollow noopener">카카오맵</a></p>
+</li>
+<li>
+<p class="nm">광산수완미래아동병원</p>
+<p class="meta">소아청소년과 · 운남동</p>
+<p class="addr">광주광역시 광산구 임방울대로 162</p>
+<p class="tel">☎ <a href="tel:0626052500">062-605-2500</a></p>
+<p class="hours">🕒 월~금 08:30~21:00 · 토 08:30~18:00 · 일 09:00~13:00</p>
+<p class="desc">운남동에 있는 아이 진찰과 예방접종을 보는 소아청소년과 의원입니다.</p>
+<p class="links"><a href="https://map.naver.com/p/search/%EA%B4%91%EC%82%B0%EC%88%98%EC%99%84%EB%AF%B8%EB%9E%98%EC%95%84%EB%8F%99%EB%B3%91%EC%9B%90%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%EA%B4%91%EC%A3%BC" target="_blank" rel="nofollow noopener">네이버지도</a><a href="https://place.map.kakao.com/11923784" target="_blank" rel="nofollow noopener">카카오맵</a></p>
+</li>
+<li>
+<p class="nm">광주365치과의원</p>
+<p class="meta">치과 · 수완동</p>
+<p class="addr">광주광역시 광산구 임방울대로 325</p>
+<p class="tel">☎ <a href="tel:0623832875">062-383-2875</a></p>
+<p class="hours">🕒 월~목 09:30~18:30 · 일,금,토 09:30~14:30</p>
+<p class="desc">수완동에 있는 충치·잇몸 치료와 정기 검진을 보는 치과 의원입니다.</p>
+<p class="links"><a href="https://map.naver.com/p/search/%EA%B4%91%EC%A3%BC365%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%EA%B4%91%EC%A3%BC" target="_blank" rel="nofollow noopener">네이버지도</a><a href="https://place.map.kakao.com/26472796" target="_blank" rel="nofollow noopener">카카오맵</a></p>
+</li>
+<li>
+<p class="nm">광주보훈병원 응급실</p>
+<p class="meta">병원·요양 · 산월동</p>
+<p class="addr">광주광역시 광산구 첨단월봉로 99</p>
+<p class="tel">☎ <a href="tel:0626026119">062-602-6119</a></p>
+<p class="hours">🕒 24시간</p>
+<p class="desc">산월동에 있는 입원 병상을 갖춘 병원급 의료기관입니다.</p>
+<p class="links"><a href="https://map.naver.com/p/search/%EA%B4%91%EC%A3%BC%EB%B3%B4%ED%9B%88%EB%B3%91%EC%9B%90%20%EC%9D%91%EA%B8%89%EC%8B%A4%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%EA%B4%91%EC%A3%BC" target="_blank" rel="nofollow noopener">네이버지도</a><a href="https://place.map.kakao.com/1737611163" target="_blank" rel="nofollow noopener">카카오맵</a></p>
+</li>
+<li>
+<p class="nm">광주센트럴병원 응급실</p>
+<p class="meta">병원·요양 · 신가동</p>
+<p class="addr">광주광역시 광산구 수완로 6</p>
+<p class="tel">☎ <a href="tel:0629605119">062-960-5119</a></p>
+<p class="hours">🕒 24시간</p>
+<p class="desc">신가동에 있는 입원 병상을 갖춘 병원급 의료기관입니다.</p>
+<p class="links"><a href="https://map.naver.com/p/search/%EA%B4%91%EC%A3%BC%EC%84%BC%ED%8A%B8%EB%9F%B4%EB%B3%91%EC%9B%90%20%EC%9D%91%EA%B8%89%EC%8B%A4%20%EA%B4%91%EC%82%B0%EA%B5%AC%20%EA%B4%91%EC%A3%BC" target="_blank" rel="nofollow noopener">네이버지도</a><a href="https://place.map.kakao.com/189727425" target="_blank" rel="nofollow noopener">카카오맵</a></p>
+</li>
+</ul>
+<p class="note"><a href="hospital/">병의원·약국 3,263곳 전체 목록 보기 →</a></p>
+<h2>차로 1시간 안 아이 나들이</h2>
+<p class="note">광주광역시에서 가장 가까운 곳부터 적었습니다. 요금·운영시간은 원본 사이트에 정리해 두었습니다.</p>
+<ul class="list">
+<li>
+<p class="nm">5·18민주화운동기념관</p>
+<p class="meta">광주 서구 쌍촌동 · 초등 이상</p>
+<p class="hours">🚗 차로 약 2분</p>
+<p class="fee">💳 무료</p>
+</li>
+<li>
+<p class="nm">함평 자연생태공원</p>
+<p class="meta">함평 · 전체</p>
+<p class="hours">🚗 차로 약 3분</p>
+<p class="fee">💳 확인 안내</p>
+</li>
+<li>
+<p class="nm">운천저수지</p>
+<p class="meta">서구 쌍촌동 · 전체</p>
+<p class="hours">🚗 차로 약 4분</p>
+<p class="fee">💳 확인 안내</p>
+</li>
+<li>
+<p class="nm">김대중컨벤션센터 화해갤러리</p>
+<p class="meta">서구 상무누리로 · 전체</p>
+<p class="hours">🚗 차로 약 5분</p>
+<p class="fee">💳 전시별 상이</p>
+</li>
+<li>
+<p class="nm">광주가톨릭박물관</p>
+<p class="meta">서구 상무대로 · 전체</p>
+<p class="hours">🚗 차로 약 5분</p>
+<p class="fee">💳 확인 안내</p>
+</li>
+<li>
+<p class="nm">광주학생독립운동기념관</p>
+<p class="meta">학생독립로 30 · 전체</p>
+<p class="hours">🚗 차로 약 7분</p>
+<p class="fee">💳 무료</p>
+</li>
+</ul>
+<p class="note"><a href="trip/">아이 나들이 1,493곳 전체 보기 →</a></p>
+<h2>2026년 12월 축제·공연·전시</h2>
+<p class="note">이번 달에 열리는 행사 중 일부입니다. 전체 일정은 축제·공연 목록에 있습니다.</p>
+<ul class="list">
+<li>
+<p class="nm">[패키지] ACC 브런치콘서트 플러스</p>
+<p class="meta">공연 · 광주 동구 · 국립아시아문화전당</p>
+<p class="hours">📅 2026.02.25(수)~12.23(수)</p>
+<p class="hours">🕒 시간은 예매처 확인</p>
+<p class="addr">광주광역시 동구 문화전당로 38</p>
+<p class="fee">💳 330,000원~</p>
+<p class="age">👥 전체 관람가</p>
+<p class="desc">「[패키지] ACC 브런치콘서트 플러스」은(는) 전라남도 국립아시아문화전당에서 열리는 복합 공연입니다. 기간은 2026-02-25 ~ 2026-12-23입니다. 현재 진행중 상태입니다.</p>
+<p class="links"><a href="https://www.accf.or.kr/main/product/detail/ko/311" target="_blank" rel="nofollow noopener">공식 안내·예매</a><a href="https://map.naver.com/p/search/%EA%B5%AD%EB%A6%BD%EC%95%84%EC%8B%9C%EC%95%84%EB%AC%B8%ED%99%94%EC%A0%84%EB%8B%B9" target="_blank" rel="nofollow noopener">네이버지도</a></p>
+<p class="meta">공개 일정(onpublic 2026-12-10 확인 · 주최 측 공지 확인 권장)</p>
+</li>
+<li>
+<p class="nm">2026 섬 방문의 해</p>
+<p class="meta">축제·행사 · 여수시 · 여수거북선축제</p>
+<p class="hours">📅 2026.03.01(일)~12.31(목)</p>
+<p class="hours">🕒 시간은 예매처 확인</p>
+<p class="addr">전남광주통합특별시 여수시 선어시장길 6</p>
+<p class="fee">💳 무료</p>
+<p class="age">👥 전체 관람가</p>
+<p class="desc">2026 섬 방문의 해는 대한민국 섬이 지닌 생태·문화적 자산을 새롭게 조명하고, 대한민국을 세계가 주목하는 섬 관광 강국으로의 도약을 본격화한다. 특히, 2026년은 세계 최초로 섬을 주제로 개최되는 &#x27;2026 여수세계섬박람회&#x27;와 연계하여 더욱 풍성한 볼거리와 즐길거리를 제공한다. 박람회의 열기를 전국 섬으로 확산시키고, 섬 여행비 지원 프로모션부터 문화 주간 행사 등 2026년 한 해 동안 펼쳐지는 다채로운 프로그램을 통해 섬이 선사하는 진정한 휴식과 새로운 활력을 직접 경험할 수 있다.</p>
+<p class="links"><a href="https://www.visitisland.kr" target="_blank" rel="nofollow noopener">공식 안내·예매</a><a href="https://map.naver.com/p/search/%EC%97%AC%EC%88%98%EA%B1%B0%EB%B6%81%EC%84%A0%EC%B6%95%EC%A0%9C" target="_blank" rel="nofollow noopener">네이버지도</a></p>
+<p class="meta">공개 일정(onpublic 2026-12-10 확인 · 주최 측 공지 확인 권장)</p>
+</li>
+<li>
+<p class="nm">2026 문화가 있는 날 청춘마이크</p>
+<p class="meta">축제·행사 · 광주 북구 · 2026 문화가 있는 날 청춘마이크</p>
+<p class="hours">📅 2026.03.12(목)~12.11(금)</p>
+<p class="hours">🕒 시간은 예매처 확인</p>
+<p class="addr">광주광역시 북구 하서로 50</p>
+<p class="fee">💳 무료</p>
+<p class="age">👥 전체 관람가</p>
+<p class="desc">[청춘어람, &#x27;전통을 따르는 청년 새로움을 찾는 노년&#x27;] &#x27;청춘어람&#x27;은 청년과 신노년세대의 공명을 통해 세대의 벽을 허물고, 경험과 새로움을 나누며 동반성장하는 문화플랫폼이다. ​2026 문화요일 청춘마이크 전라·제주권은 지역공연팀에게 일상 속 공연 기회와 교류·협력의 장을 제공하여 성장의 발판을 마련하고, 이를 통해 지역 간 균형 있는 문화 참여 기회를 확대함으로써 모든 국민이 일상에서 예술을 누리는 지역 문화 균형 발전을 실현한다.</p>
+<p class="links"><a href="http://youngmic.com" target="_blank" rel="nofollow noopener">공식 안내·예매</a><a href="https://map.naver.com/p/search/2026%20%EB%AC%B8%ED%99%94%EA%B0%80%20%EC%9E%88%EB%8A%94%20%EB%82%A0%20%EC%B2%AD%EC%B6%98%EB%A7%88%EC%9D%B4%ED%81%AC" target="_blank" rel="nofollow noopener">네이버지도</a></p>
+<p class="meta">공개 일정(onpublic 2026-12-10 확인 · 주최 측 공지 확인 권장)</p>
+</li>
+<li>
+<p class="nm">어쩌다보니 [전남 광주]</p>
+<p class="meta">공연 · 광주 서구 · 기분좋은극장</p>
+<p class="hours">📅 2026.11.20(금)~01.03(일)</p>
+<p class="hours">🕒 시간은 예매처 확인</p>
+<p class="addr">광주광역시 서구 상무중앙로 90</p>
+<p class="fee">💳 40,000원~</p>
+<p class="age">👥 전체 관람가</p>
+<p class="desc">「어쩌다보니 [전남 광주]」은(는) 전라남도 기분좋은극장 [상무지구]에서 열리는 연극 공연입니다. 기간은 2026-11-20 ~ 2027-01-03입니다. 현재 진행중 상태입니다.</p>
+<p class="links"><a href="http://www.ticketlink.co.kr/product/66413" target="_blank" rel="nofollow noopener">공식 안내·예매</a><a href="https://map.naver.com/p/search/%EA%B8%B0%EB%B6%84%EC%A2%8B%EC%9D%80%EA%B7%B9%EC%9E%A5" target="_blank" rel="nofollow noopener">네이버지도</a></p>
+<p class="meta">공개 일정(onpublic 2026-12-10 확인 · 주최 측 공지 확인 권장)</p>
+</li>
+<li>
+<p class="nm">양림 크리스마스 문화축제</p>
+<p class="meta">축제·행사 · 광주 남구 · 양림 크리스마스 문화축제</p>
+<p class="hours">📅 2026.12.01(화)~12.31(목)</p>
+<p class="hours">🕒 시간은 예매처 확인</p>
+<p class="addr">광주광역시 남구 양림동 52-2 양림오거리</p>
+<p class="fee">💳 무료</p>
+<p class="age">👥 전체 관람가</p>
+<p class="desc">전남광주통합특별시 남구(구청장 김병내) 양림동이 연말연시 크리스마스 감성으로 물든다.남구는 24일 “양림동이 간직한 역사‧문화적 자산에 크리스마스의 따뜻한 분위기를 더한 겨울 축제를 준비했다”면서 “오는 28일 대형 크리스마스 트…</p>
+<p class="links"><a href="http://www.dailyjn.kr/" target="_blank" rel="nofollow noopener">공식 안내·예매</a><a href="https://map.naver.com/p/search/%EC%96%91%EB%A6%BC%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EB%AC%B8%ED%99%94%EC%B6%95%EC%A0%9C" target="_blank" rel="nofollow noopener">네이버지도</a></p>
+<p class="meta">공개 일정(onpublic 2026-12-10 확인 · 주최 측 공지 확인 권장)</p>
+</li>
+</ul>
+<p class="note"><a href="event/">축제·공연·전시 79건 전체 보기 →</a></p>
+<h2>혜택이 큰 할인 브랜드</h2>
+<p class="note">사이트가 매긴 혜택 점수 순서로 앞선 브랜드입니다. 자세한 조건은 할인·이벤트 목록에 있습니다.</p>
+<ul class="list">
+<li>
+<p class="nm">교촌치킨</p>
+<p class="desc">광주 교촌치킨 15곳. 포장 10% 할인 프로모션</p>
+<p class="meta">🎁 포장 10% 할인 프로모션 · 상시 ~ 2026.12.31</p>
+<p class="meta">🎁 2026 겨울 고객 감사제 · 2026.12.01 ~ 12.31</p>
+</li>
+<li>
+<p class="nm">이니스프리</p>
+<p class="desc">광주 이니스프리 14곳. 26년 마지막 특가템 — 최대 50% + 증정</p>
+<p class="meta">🎁 26년 마지막 특가템 — 최대 50% + 증정 · 2026.12.01 ~ 12.31</p>
+<p class="meta">🎁 우리카드 3만원 결제 시 5천원 청구할인 · 2026.12.01 ~ 12.31</p>
+</li>
+<li>
+<p class="nm">BHC치킨</p>
+<p class="desc">광주 BHC치킨 13곳. 반마리 추가로 든든하게, 더하닭! 애드닭!</p>
+<p class="meta">🎁 반마리 추가로 든든하게, 더하닭! 애드닭! · 2026.01.01 ~ 12.31</p>
+<p class="meta">🎁 bhc x SKT T멤버십 · 2025.07.31 ~ 2026.12.31</p>
+</li>
+<li>
+<p class="nm">써브웨이</p>
+<p class="desc">광주 써브웨이 13곳. 쿠키 백포인트 딜 — 쿠키 1개 100포인트</p>
+<p class="meta">🎁 쿠키 백포인트 딜 — 쿠키 1개 100포인트 · 2026.12.01 ~ 12.15</p>
+<p class="meta">🎁 앱 멤버십 등급제 — 구매액 3.6% 포인트 적립 · 2026.12.01 ~ 상시</p>
+</li>
+<li>
+<p class="nm">컴포즈커피</p>
+<p class="desc">광주 컴포즈커피 13곳. 요기요 요기패스 Plus — 대표 메뉴 최대 50% 포인트 적립</p>
+<p class="meta">🎁 요기요 요기패스 Plus — 대표 메뉴 최대 50% 포인트 적립 · 2026.12.01 ~ 12.31</p>
+<p class="meta">🎁 Yellow Holiday 세트 할인 프로모션 · 2026.12.01 ~ (공지 참조)</p>
+</li>
+</ul>
+<p class="note"><a href="deal/">할인·이벤트 63개 브랜드 전체 보기 →</a></p>
+<h2>동네별 수록 수</h2>
+<p class="note">병의원·약국·마트·운동·놀이터 자료를 동·읍·면 단위로 센 것입니다. 동네 이름을 누르면 그 동네만 모아 볼 수 있습니다.</p>
+<nav class="toc"><b>동·읍·면별로 보기</b><ul>
+<li><a href="dong/chipyeong-dong/">치평동 234</a></li>
+<li><a href="dong/bongseon-dong/">봉선동 227</a></li>
+<li><a href="dong/hwajeong-dong/">화정동 226</a></li>
+<li><a href="dong/unam-dong/">운암동 194</a></li>
+<li><a href="dong/usan-dong/">우산동 180</a></li>
+<li><a href="dong/ssangchon-dong/">쌍촌동 176</a></li>
+<li><a href="dong/duam-dong/">두암동 175</a></li>
+<li><a href="dong/geumho-dong/">금호동 170</a></li>
+<li><a href="dong/hak-dong/">학동 155</a></li>
+<li><a href="dong/jinwol-dong/">진월동 145</a></li>
+<li><a href="dong/wolgye-dong/">월계동 134</a></li>
+<li><a href="dong/nongseong-dong/">농성동 128</a></li>
+<li><a href="dong/yongbong-dong/">용봉동 126</a></li>
+<li><a href="dong/pungam-dong/">풍암동 121</a></li>
+<li><a href="dong/wolsan-dong/">월산동 115</a></li>
+<li><a href="dong/gyerim-dong/">계림동 114</a></li>
+<li><a href="dong/juwol-dong/">주월동 111</a></li>
+<li><a href="dong/songjeong-dong/">송정동 109</a></li>
+<li><a href="dong/">동·읍·면 전체 116곳</a></li>
+</ul></nav>
+</div></main>
 <footer><div class="wrap">
-<h2>광주광역시 생활정보 다른 목록</h2>
-<ul><li><a href="../../">전체 화면</a></li><li><a href="../hospital/">병의원·약국</a></li><li><a href="../mart/">마트·편의·전통시장</a></li><li><a href="../sports/">운동·체육</a></li><li><a href="../kids/">놀이터·키즈카페</a></li><li><a href="../trip/">아이 나들이</a></li><li><a href="../event/">축제·공연</a></li><li><a href="../deal/">내주변 할인·이벤트</a></li><li><a href="../bus/">버스노선표</a></li></ul>
-<p class="fine">자료는 2026년 12월 10일 카카오맵·공공데이터 교차확인으로 정리했습니다. 영업시간·요금·운행 시각은 바뀔 수 있어 방문 전 공식 안내를 확인하세요.
-문의·수정 제보는 <a href="https://forms.gle/8Zb9nMSg4mWJ7W6z9" target="_blank" rel="noopener">제보 폼</a>으로 주세요.</p>
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/gwangju/">🏠 광주광역시 생활정보</a></li><li><a href="https://seosan-info.github.io/gwangju/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/gwangju/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/gwangju/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/gwangju/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/gwangju/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/gwangju/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/gwangju/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/gwangju/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/gwangju/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/gwangju/guide/dong/">🏘️ 동·읍·면별 116곳</a></li>
+</ul>
+<p class="fine">광주광역시 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
 </div></footer>
 </body>
 </html>

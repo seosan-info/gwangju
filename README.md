@@ -1,6 +1,6 @@
 # 광주광역시 생활정보
 
-https://seosan-info.github.io/gwangju/
+https://today-local.com/gwangju/
 
 - 병의원·약국 3,263곳 (data-clinic.js 분리) · 마트·편의 1,549 · 운동·체육 818 · 놀이터·키즈카페 262
 - 아이 나들이 1,493곳 (광주시청 출발 OSRM ×1.03) · 축제·공연 81건 · 12월 할인 64개 브랜드 · 시내버스 367개 노선
